@@ -7,3 +7,4 @@
 - find precisely when link traversal doesn't work (present continuation)
 - bundle to publish on AMO
 - make sure the toggle on/of works
+- quickly tested on Chromium, loads Aframe page but have to detect specific page display
