@@ -1,5 +1,6 @@
 #To do
 
+- test with smb:// or ftp:// and similar file related protocols
 - richer configuration page (more colors, add meshes, add layouts)
 - template format going being the configuration page
 - uploading using FormData() (even though limited by `File()`)
